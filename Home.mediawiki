@@ -22,8 +22,9 @@ This plugin allows you to insert HTML5 audio & video tags into your articles.
 * video_ogg = URL or path to the OGG video file
 * width* = Width of the video
 
-* = These values can also be set globally as default using the option of the HTML5Video plugin.
-=== Example ===
-audio: {html5audio controls=1? autoplay=0? preload=auto? loop=0? audio_mp3=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.mp3] audio_ogg=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.ogg] nosupport_de=Leider unterstützt Ihr Browser kein HTML5-Audio.?}
+*=These values can also be set globally as default using the option of the HTML5Video plugin.
 
-video: {html5video width=640? height=360? controls=1? autoplay=0? preload=auto? poster_visibility=1? loop=0? video_mp4=[http://media.w3.org/2010/05/sintel/trailer.mp4] video_ogg=[http://media.w3.org/2010/05/sintel/trailer.ogv] poster=[http://media.w3.org/2010/05/sintel/poster.png]nosupport_de=Leider unterstützt Ihr Browser kein HTML5-Video.?}
+=== Example ===
+audio: {html5audio controls=1 autoplay=0 preload=auto loop=0 audio_mp3=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.mp3] audio_ogg=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.ogg] nosupport_de=Leider unterstützt Ihr Browser kein HTML5-Audio.}
+
+video: {html5video width=640 height=360 controls=1 autoplay=0 preload=auto poster_visibility=1 loop=0 video_mp4=[http://media.w3.org/2010/05/sintel/trailer.mp4] video_ogg=[http://media.w3.org/2010/05/sintel/trailer.ogv] poster=[http://media.w3.org/2010/05/sintel/poster.png] nosupport_de=Leider unterstützt Ihr Browser kein HTML5-Video.}
