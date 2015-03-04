@@ -2,25 +2,25 @@
 This plugin allows you to insert HTML5 audio & video tags into your articles.
 
 === Supported options ===
- *  audio_aac = URL or path to the AAC audio file
- *  audio_mp3 = URL or path to the MP3 audio file
- *  audio_ogg = URL or path to the OGG audio file
- *  audio_wav = URL or path to the WAV audio file
- *  autoplay* = The video will be started right after showing the article
- *  controls* = Show control bar
- *  height* = Height of the videos
- *  loop* = Should the video be played in an infinite loop
- *  nocontextmenu* = Disable context menu (right mouse click)for this video
- *  nosupport* = Message text  that will be displayed if a browser does not support HTML5 Audio/Video
- *  nosupport_<languege_code> = Localized message text  that will be displayed if a browser does not support HTML5 Audio/Video
- *  poster = URL or path to the poster imige file
- *  poster_visibility* = Display a poster in general
- *  preload* = Control of preloading. Possible values: auto, metadata, none
- *  text_track = Display subtitles. This option can be used multiple times. Implicite list of suboptions: kind|src|srclang|label
- *  video_mp4 = URL or path to the MP4 video file
- *  video_webm = URL or path to the WebM video file
- *  video_ogg = URL or path to the OGG video file
- *  width* = Width of the video
+* audio_aac = URL or path to the AAC audio file
+* audio_mp3 = URL or path to the MP3 audio file
+* audio_ogg = URL or path to the OGG audio file
+* audio_wav = URL or path to the WAV audio file
+* autoplay* = The video will be started right after showing the article
+* controls* = Show control bar
+* height* = Height of the videos
+* loop* = Should the video be played in an infinite loop
+* nocontextmenu* = Disable context menu (right mouse click)for this video
+* nosupport* = Message text  that will be displayed if a browser does not support HTML5 Audio/Video
+* nosupport_<languege_code> = Localized message text  that will be displayed if a browser does not support HTML5 Audio/Video
+* poster = URL or path to the poster imige file
+* poster_visibility* = Display a poster in general
+* preload* = Control of preloading. Possible values: auto, metadata, none
+* text_track = Display subtitles. This option can be used multiple times. Implicite list of suboptions: kind|src|srclang|label
+* video_mp4 = URL or path to the MP4 video file
+* video_webm = URL or path to the WebM video file
+* video_ogg = URL or path to the OGG video file
+* width* = Width of the video
 
 * = These values can also be set globally as default using the option of the HTML5Video plugin.
 === Example ===
