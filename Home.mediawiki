@@ -1,5 +1,6 @@
 == HTML5 Media plugin ==
 This plugin allows you to insert HTML5 audio & video tags into your articles.
+Use the following syntax: {html5audio option1=[value1] option2=[value2] ...} or {html5video option1=[value1] option2=[value2] ...}
 
 === Supported options ===
 * audio_aac = URL or path to the AAC audio file
