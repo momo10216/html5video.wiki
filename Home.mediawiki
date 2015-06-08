@@ -27,4 +27,4 @@ This plugin allows you to insert HTML5 audio & video tags into your articles.
 === Example ===
 <pre>audio: {html5audio controls=1 autoplay=0 preload=auto loop=0 audio_mp3=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.mp3] audio_ogg=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.ogg] nosupport_de=Leider unterstützt Ihr Browser kein HTML5-Audio.}</pre>
 
-<pre>video: {html5video width=[640] height=[360] controls=[1] autoplay=[0] preload=[auto] poster_visibility=[1] loop=[0] video_mp4=[http://media.w3.org/2010/05/sintel/trailer.mp4] video_ogg=[http://media.w3.org/2010/05/sintel/trailer.ogv] poster=[http://media.w3.org/2010/05/sintel/poster.png] nosupport_de=[[Leider unterstützt Ihr Browser kein HTML5-Video.]]}</pre>
+<html>video: {html5video width=[640] height=[360] controls=[1] autoplay=[0] preload=[auto] poster_visibility=[1] loop=[0] video_mp4=[http://media.w3.org/2010/05/sintel/trailer.mp4] video_ogg=[http://media.w3.org/2010/05/sintel/trailer.ogv] poster=[http://media.w3.org/2010/05/sintel/poster.png] nosupport_de=[[Leider unterstützt Ihr Browser kein HTML5-Video.]]}</html>
