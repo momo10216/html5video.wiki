@@ -29,3 +29,6 @@ Use the following syntax: {html5audio option1=[value1] option2=[value2] ...} or 
 audio: {html5audio controls=[1] autoplay=[0] preload=[auto] loop=[0] audio_mp3=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.mp3] audio_ogg=[http://cczwei.mirror.speedpartner.de/cc2audio/CC-Zwei-380.ogg] nosupport_de=[Leider unterstützt Ihr Browser kein HTML5-Audio.]}
 
 video: {html5video width=[640] height=[360] controls=[1] autoplay=[0] preload=[auto] poster_visibility=[1] loop=[0] video_mp4=[http://media.w3.org/2010/05/sintel/trailer.mp4] video_ogg=[http://media.w3.org/2010/05/sintel/trailer.ogv] poster=[http://media.w3.org/2010/05/sintel/poster.png] nosupport_de=[Leider unterstützt Ihr Browser kein HTML5-Video.]}
+
+=== Responsive design ===
+You can identify the video by tag (video), class (html5video) or id (html5video_x) and add definitions about width and height to your CSS. Example here https://www.w3schools.com/Css/css_rwd_videos.asp
